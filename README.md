@@ -10,6 +10,6 @@ brew tap bymatheus/tap
 
 | App | Install | Description |
 | --- | --- | --- |
-| [Glance](https://github.com/bymatheus/glance) | `brew install --cask bymatheus/tap/glance` | Minimal menu bar monitor for CPU and RAM |
+| [Glance](https://github.com/bymatheus/glance) | `brew trust --cask bymatheus/tap/glance && brew install --cask bymatheus/tap/glance` | Minimal menu bar monitor for CPU and RAM |
 
 Update with `brew upgrade --cask glance`. Remove with `brew uninstall --cask glance`.

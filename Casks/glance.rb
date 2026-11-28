@@ -1,6 +1,6 @@
 cask "glance" do
   version "1.0.0"
-  sha256 "6386f39bb9695e89cd7163f261f2346afc667eda7c90a5849dbf3c0aba77ffc2"
+  sha256 "c8be61afa8c1f1efa73417073ffe0cec151df497292ec890831bbe79d39ba47e"
 
   url "https://github.com/bymatheus/glance/releases/download/v#{version}/Glance-#{version}.zip"
   name "Glance"
@@ -12,7 +12,7 @@ cask "glance" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Glance.app"
 
