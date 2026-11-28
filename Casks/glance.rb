@@ -16,9 +16,15 @@ cask "glance" do
 
   app "Glance.app"
 
-  uninstall quit: "studio.m2l.glance"
+  uninstall quit: [
+    "io.github.bymatheus.glance",
+    "studio.m2l.glance",
+  ]
 
-  zap trash: [ "~/Library/Preferences/io.github.bymatheus.glance.plist", "~/Library/Preferences/studio.m2l.glance.plist", ]
+  zap trash: [
+    "~/Library/Preferences/io.github.bymatheus.glance.plist",
+    "~/Library/Preferences/studio.m2l.glance.plist",
+  ]
 
   caveats <<~EOS
     Glance is not notarized by Apple. If macOS blocks it on first launch,
