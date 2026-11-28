@@ -1,6 +1,6 @@
 cask "glance" do
-  version "1.0.0"
-  sha256 "c8be61afa8c1f1efa73417073ffe0cec151df497292ec890831bbe79d39ba47e"
+  version "1.0.1"
+  sha256 "d5fdd4b46e1d7e7e07347872ab3c00415467d6491c27bcde010175474e98831e"
 
   url "https://github.com/M2L-Product-Studio/glance/releases/download/v#{version}/Glance-#{version}.zip"
   name "Glance"
