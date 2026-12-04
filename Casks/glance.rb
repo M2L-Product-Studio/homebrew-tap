@@ -27,8 +27,8 @@ cask "glance" do
   ]
 
   caveats <<~EOS
-    Glance is not notarized by Apple. If macOS blocks it on first launch,
-    right-click Glance.app in Finder and choose Open, or run:
+    Glance is not notarized by Apple yet, so macOS blocks it on first launch.
+    Open System Settings > Privacy & Security and click "Open Anyway", or run:
       xattr -dr com.apple.quarantine #{appdir}/Glance.app
   EOS
 end
